@@ -2,7 +2,7 @@
 
 [English](README.md) · [演示 / Demo](DEMO.md) · [领域说明 / Domain notes](DOMAIN-NOTES.md)
 
-Agnes Harness（AGH）的药厂质量应用插件，包名 `@agnes-showcase/pharma-gmp`，版本 1.2.5。沙叶 / Sableleaf OSD、人员、产品、签名和证据均为虚构合成。本应用是非无菌片剂/胶囊质量系统的教学示例，未经计算机化系统验证，不可用于真实放行或申报。
+Agnes Harness（AGH）的药厂质量应用插件，包名 `@agnes-showcase/pharma-gmp`，版本 1.2.6。沙叶 / Sableleaf OSD、人员、产品、签名和证据均为虚构合成。本应用是非无菌片剂/胶囊质量系统的教学示例，未经计算机化系统验证，不可用于真实放行或申报。
 
 ## 做什么
 
@@ -15,15 +15,15 @@ Agnes Harness（AGH）的药厂质量应用插件，包名 `@agnes-showcase/phar
 需要支持插件 API `^5.0.0` 的 AGH，Node >= 24.10。从 Git 安装（仓库已提交构建好的 `dist/`）：
 
 ```sh
-agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-pharma-gmp#v1.2.5
+agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-pharma-gmp#v1.2.6
 ```
 
 也可以打成 `.tgz` 再安装：
 
 ```sh
-git clone --branch v1.2.5 https://github.com/AgnesAI-Labs/agh-app-pharma-gmp.git
-agh plugins pack ./agh-app-pharma-gmp ./pharma-gmp-1.2.5.tgz
-agh plugins add ./pharma-gmp-1.2.5.tgz
+git clone --branch v1.2.6 https://github.com/AgnesAI-Labs/agh-app-pharma-gmp.git
+agh plugins pack ./agh-app-pharma-gmp ./pharma-gmp-1.2.6.tgz
+agh plugins add ./pharma-gmp-1.2.6.tgz
 ```
 
 在插件页审阅准确的能力和完整性后信任、启用；在 **设置 → 应用** 预览并采纳沙叶应用。安装本身不采纳应用。选择 Demo 模型可通过 `call pharma_inspect {"batch":"B-2410-017"}` 等精确工具提示复现。推理步骤使用真实模型并参考 DEMO。`/?admin` 与 `agh app clear` 保留恢复能力。请勿将 home 指向真实 AGH 数据。

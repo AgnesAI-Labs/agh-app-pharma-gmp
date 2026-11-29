@@ -1,6 +1,6 @@
 {
   "name": "@agnes-showcase/pharma-gmp",
-  "version": "1.2.5",
+  "version": "1.2.6",
   "type": "module",
   "license": "Apache-2.0",
   "repository": {
@@ -17,6 +17,7 @@
     "quality"
   ],
   "engines": {
+    "agh": ">=0.1.0 <0.2.0",
     "node": ">=24.10"
   },
   "exports": "./dist/index.js",

@@ -2,7 +2,7 @@
 
 [简体中文](README.zh-CN.md) · [Demo](DEMO.md) · [Domain notes](DOMAIN-NOTES.md)
 
-An installable pharmaceutical quality application for Agnes Harness (AGH), package `@agnes-showcase/pharma-gmp` 1.2.5. Sableleaf OSD, people, products, signatures and evidence are fictional and synthetic. This unvalidated teaching system models nonsterile tablets/capsules and must not be used for real batch release or regulatory submissions.
+An installable pharmaceutical quality application for Agnes Harness (AGH), package `@agnes-showcase/pharma-gmp` 1.2.6. Sableleaf OSD, people, products, signatures and evidence are fictional and synthetic. This unvalidated teaching system models nonsterile tablets/capsules and must not be used for real batch release or regulatory submissions.
 
 ## What it does
 
@@ -15,15 +15,15 @@ The Quality Assistant is the single entry. It delegates fresh investigation, rev
 Requires AGH with plugin API `^5.0.0` and Node >= 24.10. From Git (the repository commits the built `dist/`):
 
 ```sh
-agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-pharma-gmp#v1.2.5
+agh plugins add git:https://github.com/AgnesAI-Labs/agh-app-pharma-gmp#v1.2.6
 ```
 
 Or build a shareable archive and install that:
 
 ```sh
-git clone --branch v1.2.5 https://github.com/AgnesAI-Labs/agh-app-pharma-gmp.git
-agh plugins pack ./agh-app-pharma-gmp ./pharma-gmp-1.2.5.tgz
-agh plugins add ./pharma-gmp-1.2.5.tgz
+git clone --branch v1.2.6 https://github.com/AgnesAI-Labs/agh-app-pharma-gmp.git
+agh plugins pack ./agh-app-pharma-gmp ./pharma-gmp-1.2.6.tgz
+agh plugins add ./pharma-gmp-1.2.6.tgz
 ```
 
 Review exact capabilities/integrity, trust and enable in Plugins; preview and adopt Sableleaf in **Settings → Application**. Installation never adopts implicitly. Demo accepts exact tool prompts such as `call pharma_inspect {"batch":"B-2410-017"}`; use a real model for the reasoning stages in DEMO. Recovery remains available through `/?admin` and `agh app clear`. Use an isolated home.
